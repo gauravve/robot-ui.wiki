@@ -24,7 +24,7 @@
 		python manage.py sqlclear robothub | python manage.py dbshell
 
 	
-3. Populate Database (sample file).
+3. Populate Database (using sample files).
 
 		python dbbot/run.py -b robothub.db -v -a robothub dbbot/testdata/multiple/test_output.xml -k
 	
