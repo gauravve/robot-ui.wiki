@@ -9,13 +9,7 @@
 	2. Ability to Edit test cases on WEB-UI
 	3. Ability to connect to Git for just reading information. Hopefully then version control test cases using the UI.
 	4. Ability to connect to JIRA, helping testers and BAs to write better acceptance criteria, which can be automated with little or no effort
-	4. Have a project and application level authorisation and authentication mechanism
-
-* Data Model 
-	1. 	Using DBBot at this stage. https://github.com/robotframework/DbBot
-	2. 	Currently exposing REST API for all DBBot objects using Django REST Framework. 
-	3. 	Project and Application object have been added to the DBBot model to provide an Authorization layer at a project and application level.  
-
+	4. Have project and application level authorisation and authentication mechanism
 
 
 ## Setup ##
