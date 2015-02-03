@@ -14,14 +14,13 @@
 
 ## Setup ##
 
-Execute all commands from within robot-ui folder
-
 1. Clone the repository
 
 		git clone https://gauravve@bitbucket.org/gauravve/robot-ui.git
 
 1. Clean Database (optional if setting up first time)
-	
+
+		cd robot-ui
 		python manage.py sqlclear robothub | python manage.py dbshell
 
 	
