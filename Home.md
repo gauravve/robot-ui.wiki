@@ -8,7 +8,7 @@
 	1. Ability to be able to store data for test reporting we will have to have information about every time a suite or a test case is run somewhere that needs to be tracked. 
 	2. Ability to Edit test cases on WEB-UI
 	3. Ability to connect to Git for just reading information. Hopefully then version control test cases using the UI.
-	4. Ability to connect to JIRA helping testers and BAs to write better acceptance criteria and which can be automated with little or no effort
+	4. Ability to connect to JIRA, helping testers and BAs to write better acceptance criteria, which can be automated with little or no effort
 	4. Have a project and application level authorisation and authentication mechanism
 
 * Data Model 
